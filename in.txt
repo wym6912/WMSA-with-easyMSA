@@ -1,0 +1,6 @@
+>seq1
+ATCGNNN
+>seq2
+ATNN
+>seq3
+AN
